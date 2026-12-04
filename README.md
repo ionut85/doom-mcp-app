@@ -39,6 +39,7 @@ The goal: play it inside ChatGPT, by voice.
 - [Development](#development)
 - [Deploying](#deploying)
 - [Project layout](#project-layout)
+- [Credits and prior art](#credits-and-prior-art)
 - [License](#license)
 
 ---
@@ -331,6 +332,17 @@ docs/PLAN.md             plan, progress, deviations and measurements
 docs/DEMO.md             demo run-sheet: prompts, checklist, fallbacks
 docs/EVAL.md             eval results (generated); notes in docs/eval/NOTES.md
 ```
+
+---
+
+## Credits and prior art
+
+This builds on [doomgeneric](https://github.com/ozkl/doomgeneric), [Freedoom](https://freedoom.github.io) and the [MCP Apps SDK](https://github.com/modelcontextprotocol/ext-apps).
+
+It was inspired by:
+- [gunnargrosch/doom-mcp](https://github.com/gunnargrosch/doom-mcp): Claude Code plays DOOM over MCP. We moved the player into the chat UI and added goal-level tools (go to, attack, autoplay).
+- [Chris Nager's DOOM MCP App](https://chrisnager.com/blog/doom-runs-in-chatgpt-and-claude/): DOOM inline in ChatGPT and Claude, played by a human. Here the model plays, or you direct it by voice.
+- [Cloudflare's DOOM multiplayer on Workers](https://blog.cloudflare.com/doom-multiplayer-workers/).
 
 ---
 
