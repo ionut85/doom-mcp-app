@@ -342,6 +342,7 @@ This builds on [doomgeneric](https://github.com/ozkl/doomgeneric), [Freedoom](ht
 It was inspired by:
 - [gunnargrosch/doom-mcp](https://github.com/gunnargrosch/doom-mcp): Claude Code plays DOOM over MCP. We moved the player into the chat UI and added goal-level tools (go to, attack, autoplay).
 - [Chris Nager's DOOM MCP App](https://chrisnager.com/blog/doom-runs-in-chatgpt-and-claude/): DOOM inline in ChatGPT and Claude, played by a human. Here the model plays, or you direct it by voice.
+- [MCP Apps arcade server](https://github.com/modelcontextprotocol/ext-apps/pull/346) (ext-apps PR #346): showed that MCP Apps can run DOOM. Our starting point was to recreate this with the model playing.
 - [Cloudflare's DOOM multiplayer on Workers](https://blog.cloudflare.com/doom-multiplayer-workers/).
 
 ---
